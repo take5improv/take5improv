@@ -1,0 +1,14 @@
+# Take 5 Improv website
+
+The website for [Take 5 Improv](https://www.take5improv.com), written in plain HTML and hosted free on GitHub Pages.
+There is nothing to build: edit a file, commit it, and the site updates in a minute or two.
+
+| To change | Edit |
+| --- | --- |
+| Words, shows, links | `index.html` (each section is labelled with a comment) |
+| Colors, fonts, spacing | `css/style.css` (colors are at the top) |
+| Pictures | `images/` |
+| Older event posts | `events/` |
+| Where form messages go | `WEB3FORMS_KEY` at the top of `js/main.js` |
+
+The fonts, Young Serif and Bitter, are open source (license in `fonts/OFL.txt`).
