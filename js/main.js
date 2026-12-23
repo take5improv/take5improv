@@ -1,6 +1,6 @@
 // Form delivery (web3forms.com). Paste the access key for the inbox that should
 // receive messages between the quotes. Both forms on the site use it.
-const WEB3FORMS_KEY = '';
+const WEB3FORMS_KEY = '01a5bc55-8240-46c3-843e-61776c4bc14c';
 
 // Phone menu
 const menu = document.getElementById('menu');
