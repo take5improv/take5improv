@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tickets | Take 5 Improv</title>
+  <meta name="description" content="Tickets for Take 5 Improv shows and classes in Renton, Washington.">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <main class="white center">
+    <div class="wrap narrow">
+      <h1>Tickets</h1>
+      <!-- The ticketing site's address goes in this link, and nowhere else. -->
+      <p><a class="button" id="go" href="https://take5-tickets.take5improv.workers.dev/">See shows and classes</a></p>
+    </div>
+  </main>
+  <script>
+    // Forward straight away, keeping endings such as #classes.
+    location.replace(document.getElementById('go').href + location.hash);
+  </script>
+</body>
+</html>
