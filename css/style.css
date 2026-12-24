@@ -130,6 +130,7 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
 .post-nav { margin-top: 3rem; }
 
 /* ----- Cast sign-in page ----- */
+.cast-logo { width: 220px; margin-bottom: 2rem; }
 .cast-steps { margin-top: 3.5rem; }
 
 /* ----- Footer ----- */
