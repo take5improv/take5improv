@@ -97,6 +97,7 @@
         <h2 class="big"><strong>Upcoming Shows</strong></h2>
         <div class="large-text">
           <p>We are thrilled to continue our partnership with Luther’s Table in 2027! More info on regular monthly shows in January. Stay tuned!</p>
+          <p>Questions about shows or tickets? Email <a href="mailto:boxoffice@take5improv.com">boxoffice@take5improv.com</a>.</p>
         </div>
         <img class="show-poster" src="images/directors-cut-poster.jpg" width="1280" height="1083" loading="lazy" alt="Director’s Cut, the improvised film festival: a hand-drawn film clapperboard">
       </div>
@@ -114,7 +115,7 @@
           <form class="js-form signup" action="https://api.web3forms.com/submit" method="post">
             <h3>Class Interest list</h3>
             <p>Share your email with us and we’ll let you know when classes are starting up!</p>
-            <input type="hidden" name="subject" value="Class interest list signup">
+            <input type="hidden" name="subject" value="[Education] Class interest list signup">
             <input type="hidden" name="from_name" value="take5improv.com class signup">
             <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div class="signup-row">
@@ -122,6 +123,7 @@
               <button class="button" type="submit">Sign Up</button>
             </div>
             <p class="form-message" role="status" data-thanks="Thank you for your interest! We’ll be in touch."></p>
+            <p class="form-note">Questions about classes? Email <a href="mailto:education@take5improv.com">education@take5improv.com</a>.</p>
           </form>
         </div>
       </div>
@@ -245,6 +247,12 @@
             <li>Local artists seeking rehearsal or gallery spaces</li>
             <li>Improv companies looking for a physical venue to collab with in South King County</li>
           </ul>
+          <p>Prefer email? Write to us directly:</p>
+          <ul>
+            <li>Shows and tickets: <a href="mailto:boxoffice@take5improv.com">boxoffice@take5improv.com</a></li>
+            <li>Classes and teaching: <a href="mailto:education@take5improv.com">education@take5improv.com</a></li>
+            <li>Everything else: <a href="mailto:contact@take5improv.com">contact@take5improv.com</a></li>
+          </ul>
         </div>
         <form class="js-form contact-form" action="https://api.web3forms.com/submit" method="post">
           <input type="hidden" name="subject" value="New message from take5improv.com">
@@ -252,6 +260,15 @@
           <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
           <label>Name <span>(required)</span><input type="text" name="name" autocomplete="name" required></label>
           <label>Email <span>(required)</span><input type="email" name="email" autocomplete="email" required></label>
+          <!-- data-tag goes at the start of the email's subject line, so the inbox can sort by it. -->
+          <label>What’s it about? <span>(required)</span>
+            <select name="topic" required>
+              <option value="">Choose one</option>
+              <option data-tag="[BoxOffice]">Shows and tickets</option>
+              <option data-tag="[Education]">Classes and teaching</option>
+              <option>Something else</option>
+            </select>
+          </label>
           <label>Message <span>(required)</span><textarea name="message" rows="5" required></textarea></label>
           <button class="button" type="submit">Submit</button>
           <p class="form-message" role="status" data-thanks="Thank you!"></p>
