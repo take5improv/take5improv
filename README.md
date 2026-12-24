@@ -11,6 +11,8 @@ There is nothing to build: edit a file, commit it, and the site updates in a min
 | Older event posts | `events/` |
 | Where take5improv.com/tickets sends people | the link in `tickets/index.html` |
 | Where take5improv.com/cast sends people | the link in `cast/index.html` |
+| The title and description shown in search results | `<title>` and the `description` and `og:` lines at the top of each page |
+| Pages listed for search engines | `sitemap.xml` (add a line for each new page) |
 | Where form messages go | `WEB3FORMS_KEY` at the top of `js/main.js` |
 
 The fonts, Young Serif and Bitter, are open source (license in `fonts/OFL.txt`).
