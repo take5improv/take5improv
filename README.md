@@ -17,4 +17,7 @@ There is nothing to build: edit a file, commit it, and the site updates in a min
 | The `[BoxOffice]` and `[Education]` tags on form emails | `data-tag` in the contact form and `subject` in the class signup, both in `index.html` |
 | Where form messages go | `WEB3FORMS_KEY` at the top of `js/main.js` |
 
+After changing `css/style.css` or `js/main.js`, change the `?v=` date after those file names in every page that uses them.
+Otherwise returning visitors can see new pages with the old styling for about 10 minutes.
+
 The fonts, Young Serif and Bitter, are open source (license in `fonts/OFL.txt`).
