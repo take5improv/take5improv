@@ -84,6 +84,7 @@ blockquote { font-size: clamp(1.35rem, 1.85vw, 1.65rem); line-height: 1.2; margi
 .next-show { margin: 1.75rem 0; }
 .show-about { align-items: center; }
 .show-about img { width: 100%; }
+.show-quote { margin-top: 0; }
 .show-dates { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; margin: 2.5rem 0; padding: 0; list-style: none; font: 400 1.3rem/1.2 var(--heading); }
 .show-dates li { display: grid; align-items: center; min-height: 5rem; border: 1px solid; border-radius: 8px; }
 .show-dates a { display: grid; align-self: stretch; align-content: center; gap: .3rem; border-radius: 7px; background: var(--cream); color: var(--blue); text-decoration: none; }
