@@ -8,6 +8,7 @@ There is nothing to build: edit a file, commit it, and the site updates in a min
 | Words, shows, links | `index.html` (each section is labelled with a comment) |
 | Colors, fonts, spacing | `css/style.css` (colors are at the top) |
 | Pictures | `images/` |
+| Director's Cut page | `directors-cut/index.html` (after each show, update the next show at the top, the dates list, and the search engine details above `</head>`) |
 | Older event posts | `events/` |
 | Where take5improv.com/tickets sends people | the link in `tickets/index.html` |
 | Where take5improv.com/cast sends people | the link in `cast/index.html` |
