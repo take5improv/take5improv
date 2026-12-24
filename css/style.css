@@ -129,6 +129,9 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
 .post-date { font-size: .9rem; }
 .post-nav { margin-top: 3rem; }
 
+/* ----- Cast sign-in page ----- */
+.cast-steps { margin-top: 3.5rem; }
+
 /* ----- Footer ----- */
 .site-footer { display: flex; align-items: center; justify-content: center; gap: 2rem; padding: 3rem var(--side); }
 .footer-name { font: 400 1.65rem/1.2 var(--heading); letter-spacing: -.02em; margin: 0; }

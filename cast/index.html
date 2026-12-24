@@ -3,22 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cast site | Take 5 Improv</title>
+  <title>Cast Site | Take 5 Improv</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../css/style.css?v=2026-12-24">
 </head>
 <body>
-  <main class="white center">
-    <div class="wrap narrow">
-      <h1>Cast site</h1>
-      <!-- The cast site's address goes in this link, and nowhere else. -->
-      <p><a class="button" id="go" href="https://take5-cast.take5improv.workers.dev/">Sign in</a></p>
-    </div>
+  <header class="site-header">
+    <a class="site-title" href="../">Take 5 Improv</a>
+  </header>
+  <main>
+    <section class="white">
+      <div class="wrap narrow">
+        <h1>Cast site</h1>
+        <p class="large-text">The company’s schedule, casting and cycle form, for Take 5 cast members.</p>
+        <!-- The cast site's address goes in this link, and nowhere else. -->
+        <p><a class="button" href="https://take5-cast.take5improv.workers.dev/">Sign in</a></p>
+        <h2 class="cast-steps">How signing in works</h2>
+        <ol class="large-text">
+          <li>Enter the email address you gave Yichao. There’s no password.</li>
+          <li>We’ll email you a code. Type it in, and you’re there.</li>
+        </ol>
+        <p>The next page says “Cloudflare Access.” That’s the service that sends our sign-in codes, so you’re in the right place. If no code arrives, check your spam folder, then ask Yichao to check which email is on your account.</p>
+      </div>
+    </section>
   </main>
-  <script>
-    // Forward straight away, keeping endings such as #form.
-    location.replace(document.getElementById('go').href + location.hash);
-  </script>
 </body>
 </html>
