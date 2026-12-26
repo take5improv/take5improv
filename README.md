@@ -9,6 +9,7 @@ There is nothing to build: edit a file, commit it, and the site updates in a min
 | Colors, fonts, spacing | `css/style.css` (colors are at the top) |
 | Pictures | `images/` |
 | The next show and dates on the home page | the HOME and UPCOMING SHOWS blocks in `index.html` (after each show, move both to the next dates and ticket links) |
+| The yellow class strip, and the class dates and price | the CLASS STRIP and CLASSES blocks in `index.html` (take the strip out when the class is full or has started) |
 | Director's Cut page | `directors-cut/index.html` (after each show, update the next show at the top, the dates list, and the search engine details above `</head>`) |
 | Mission and values, past engagements, podcast | `about/index.html` |
 | Forwards for the removed 2026 event pages | `events/` (each sends old links to the About page) |
