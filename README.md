@@ -10,7 +10,7 @@ There is nothing to build: edit a file, commit it, and the site updates in a min
 | Pictures | `images/` |
 | Director's Cut page | `directors-cut/index.html` (after each show, update the next show at the top, the dates list, and the search engine details above `</head>`) |
 | Older event posts | `events/` |
-| Where take5improv.com/tickets sends people | the link in `tickets/index.html` |
+| Where take5improv.com/tickets sends people | the address in `tickets/index.html`, in three places |
 | The cast's sign-in page, take5improv.com/cast | `cast/index.html` |
 | The title and description shown in search results | `<title>` and the `description` and `og:` lines at the top of each page |
 | Pages listed for search engines | `sitemap.xml` (add a line for each new page) |
