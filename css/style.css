@@ -78,7 +78,6 @@ section { padding: 5.5rem 0; }
 .next-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin-top: 2rem; }
 .main-button { padding: 1.25rem 2.6rem; background: var(--yellow); color: var(--charcoal); font-size: 1.15rem; font-weight: 600; }
 .line-button { background: none; color: inherit; box-shadow: inset 0 0 0 2px; }
-.plain-link { padding: .75rem .25rem; }
 .next-picture { margin: 0; justify-self: end; width: 100%; max-width: 600px; }
 .next-picture img { width: 100%; }
 .next-picture figcaption { margin-top: .5rem; font-size: .875rem; }
@@ -162,18 +161,6 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
 .form-message:empty { display: none; }
 .contact-grid li { margin-bottom: .5rem; }
 
-/* ----- Event pages ----- */
-.events-list { display: grid; grid-template-columns: repeat(2, minmax(0, 520px)); justify-content: center; gap: 4rem; padding: 4rem var(--side); }
-.events-list img { width: 100%; aspect-ratio: 1.4; object-fit: cover; object-position: top; margin-bottom: 1.25rem; }
-.events-list h1 { font-size: 2rem; margin-bottom: 1rem; }
-.events-list h1 a { text-decoration: none; }
-.post { padding: 4rem max(var(--side), calc(50% - 22.5rem)); }
-.post h1 { font-size: clamp(2.3rem, 3.6vw, 3rem); margin-bottom: 1rem; }
-.post img { margin: 1.5rem auto; }
-.post .two-columns { gap: 1rem; }
-.post-date { font-size: .9rem; }
-.post-nav { margin-top: 3rem; }
-
 /* ----- Footer ----- */
 .site-footer { display: flex; align-items: center; justify-content: center; gap: 2rem 4rem; padding: 3rem var(--side); }
 .footer-address { margin: .5rem 0 0; }
@@ -194,7 +181,7 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
 }
 @media (max-width: 760px) {
   section { padding: 4rem 0; }
-  .two-columns, .hero-grid, .classes-grid, .events-list { grid-template-columns: minmax(0, 1fr); }
+  .two-columns, .hero-grid, .classes-grid { grid-template-columns: minmax(0, 1fr); }
   .next-grid, .shows-grid { grid-template-columns: minmax(0, 1fr); }
   .next { padding: 0 0 2rem; }
   .next-grid { gap: 1.1rem; }
@@ -207,7 +194,7 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
   .next-when, .next-where { margin-top: .8rem; font-size: 1.05rem; }
   .next-when strong, .next-where strong { font-size: 1.2rem; }
   .next-buttons { margin-top: 1.1rem; }
-  .next-buttons .main-button { width: 100%; }
+  .next-buttons .button { width: 100%; }
   .intro { padding: 2.5rem 0; }
   .intro-row { grid-template-columns: 100px minmax(0, 1fr); gap: 1.25rem; }
   .intro-row .tagline { font-size: 1.2rem; }
