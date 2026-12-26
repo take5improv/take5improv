@@ -54,7 +54,7 @@ section { padding: 5.5rem 0; }
 .site-header { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 2rem; padding: .8rem var(--side); background: var(--charcoal); color: var(--cream); }
 .site-header a { text-decoration: none; }
 .site-title { font: 400 1.4rem/1.2 var(--heading); letter-spacing: -.02em; white-space: nowrap; }
-.menu { display: flex; gap: clamp(1rem, 1.9vw, 1.8rem); white-space: nowrap; }
+.menu { display: flex; gap: clamp(1rem, 1.5vw, 1.8rem); margin-left: auto; white-space: nowrap; }
 .menu a:hover { text-decoration: underline; }
 .menu-button { display: none; }
 
@@ -64,6 +64,41 @@ section { padding: 5.5rem 0; }
 .hero-grid img { width: 100%; max-width: 560px; justify-self: end; }
 .tagline { font: 400 clamp(1.75rem, 2.6vw, 2.3rem)/1.15 var(--heading); letter-spacing: -.02em; margin: 0; }
 .hero-buttons { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); justify-content: space-between; gap: 1.5rem; margin-top: 4rem; }
+
+/* ----- Get Tickets in the top bar ----- */
+.header-tickets { padding: .7rem 1.2rem; background: var(--yellow); color: var(--charcoal); font-weight: 600; white-space: nowrap; order: 3; }
+
+/* ----- Next show, at the top of the home page ----- */
+.next { padding: 3.5rem 0; }
+.next-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 4rem; align-items: center; }
+.next h1 { margin-bottom: .75rem; }
+.next-label { margin: 0 0 .5rem; font-size: 1.2rem; font-weight: 600; color: var(--yellow); }
+.next-when, .next-where { margin: 1.25rem 0 0; font-size: 1.2rem; }
+.next-when strong, .next-where strong { font-size: 1.35rem; }
+.next-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; margin-top: 2rem; }
+.main-button { padding: 1.25rem 2.6rem; background: var(--yellow); color: var(--charcoal); font-size: 1.15rem; font-weight: 600; }
+.line-button { background: none; color: inherit; box-shadow: inset 0 0 0 2px; }
+.plain-link { padding: .75rem .25rem; }
+.next-picture { margin: 0; justify-self: end; width: 100%; max-width: 600px; }
+.next-picture img { width: 100%; }
+.next-picture figcaption { margin-top: .5rem; font-size: .875rem; }
+
+/* ----- Who we are ----- */
+.intro { padding: 3rem 0; }
+.intro-row { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 3rem; align-items: center; max-width: 1100px; }
+
+/* ----- Upcoming Shows dates ----- */
+.shows-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; max-width: 1300px; }
+.shows-grid .show-poster { margin: 0 0 0 auto; }
+.date-list { margin: 2rem 0 1.5rem; padding: 0; list-style: none; border-top: 1px solid; }
+.date-list li { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr) auto; gap: 1rem; align-items: center; padding: 1rem 0; border-bottom: 1px solid; }
+.date-list time { font: 400 2.2rem/1 var(--heading); text-align: center; }
+.date-list time span { display: block; margin-bottom: .2rem; font: 600 1rem/1 var(--body); }
+.date-list p { margin: 0; }
+.date-list .button { padding: .9rem 1.4rem; }
+.not-yet { max-width: 6rem; font-size: .95rem; text-align: center; }
+.venue { margin-top: 2rem; }
+.venue h3 { margin-bottom: .5rem; }
 
 /* ----- Shows, news, classes, theater ----- */
 .show-poster { width: 100%; max-width: 600px; margin: 2.5rem auto 0; }
@@ -132,14 +167,17 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
 .post-nav { margin-top: 3rem; }
 
 /* ----- Footer ----- */
-.site-footer { display: flex; align-items: center; justify-content: center; gap: 2rem; padding: 3rem var(--side); }
+.site-footer { display: flex; align-items: center; justify-content: center; gap: 2rem 4rem; padding: 3rem var(--side); }
+.footer-address { margin: .5rem 0 0; }
 .footer-name { font: 400 1.65rem/1.2 var(--heading); letter-spacing: -.02em; margin: 0; }
 .social { display: flex; gap: .5rem; }
 .social a { padding: .6rem; }
 .social svg { display: block; width: 24px; height: 24px; fill: currentColor; }
 
 /* ----- Smaller screens ----- */
-@media (max-width: 1180px) {
+@media (max-width: 1320px) {
+  .site-header { gap: 1rem; }
+  .header-tickets { order: 0; margin-left: auto; }
   .menu-button { display: grid; gap: 9px; padding: 14px 6px; border: 0; background: none; color: inherit; cursor: pointer; }
   .menu-button span { display: block; width: 34px; height: 2px; background: currentColor; }
   .menu { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 0; padding: .5rem var(--side) 1.5rem; background: var(--charcoal); max-height: calc(100vh - 4rem); overflow: auto; }
@@ -149,6 +187,23 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
 @media (max-width: 760px) {
   section { padding: 4rem 0; }
   .two-columns, .hero-grid, .classes-grid, .events-list { grid-template-columns: minmax(0, 1fr); }
+  .next-grid, .shows-grid { grid-template-columns: minmax(0, 1fr); }
+  .next { padding: 0 0 2rem; }
+  .next-grid { gap: 1.1rem; }
+  .next-picture { order: -1; width: auto; max-width: none; justify-self: stretch; margin: 0 calc(var(--side) * -1); }
+  .next-picture img { aspect-ratio: 3.1; object-fit: cover; object-position: top; clip-path: polygon(0 0, 100% 0, 100% 80%, 0 95%); }
+  .next-picture figcaption { margin: .35rem var(--side) 0; font-size: .8rem; }
+  .next h1 { margin-bottom: .4rem; }
+  .next-label { margin-bottom: .2rem; font-size: 1.05rem; }
+  .next .tagline { font-size: 1.3rem; }
+  .next-when, .next-where { margin-top: .8rem; font-size: 1.05rem; }
+  .next-when strong, .next-where strong { font-size: 1.2rem; }
+  .next-buttons { margin-top: 1.1rem; }
+  .next-buttons .main-button { width: 100%; }
+  .intro { padding: 2.5rem 0; }
+  .intro-row { grid-template-columns: 100px minmax(0, 1fr); gap: 1.25rem; }
+  .intro-row .tagline { font-size: 1.2rem; }
+  .date-list li { grid-template-columns: 2.8rem minmax(0, 1fr) auto; gap: .75rem; }
   .hero { padding: 2rem 0 4rem; }
   .hero-grid { gap: 2rem; }
   .hero-grid img, .show-picture { order: -1; justify-self: center; max-width: 340px; }
@@ -156,6 +211,12 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
   .news-row > img, .theater-grid > img { order: -1; }
   .classes-grid > img { min-height: 0; height: auto; }
   .theater-grid img { aspect-ratio: 1.4; }
-  .site-footer { flex-direction: column; gap: 1rem; }
+  .site-footer { flex-direction: column; gap: 1.5rem; text-align: center; }
+  .header-tickets { padding: .7rem 1rem; }
+}
+@media (max-width: 380px) {
+  .site-header { gap: .6rem; padding-inline: 1rem; }
+  .site-title { font-size: 1.15rem; }
+  .header-tickets { padding: .65rem .8rem; font-size: .9rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
