@@ -10,6 +10,7 @@ There is nothing to build: edit a file, commit it, and the site updates in a min
 | Pictures | `images/` |
 | The next show and dates on the home page | the HOME and UPCOMING SHOWS blocks in `index.html` (after each show, move both to the next dates and ticket links) |
 | Director's Cut page | `directors-cut/index.html` (after each show, update the next show at the top, the dates list, and the search engine details above `</head>`) |
+| Mission and values, past engagements, podcast | `about/index.html` |
 | Older event posts | `events/` |
 | Where take5improv.com/tickets sends people | the address in `tickets/index.html`, in three places |
 | The cast's sign-in page, take5improv.com/cast | `cast/index.html` |
