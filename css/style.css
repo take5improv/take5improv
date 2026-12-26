@@ -66,7 +66,7 @@ section { padding: 5.5rem 0; }
 .hero-buttons { display: grid; grid-template-columns: repeat(3, minmax(0, 270px)); justify-content: space-between; gap: 1.5rem; margin-top: 4rem; }
 
 /* ----- Shows, news, classes, theater ----- */
-.show-poster { width: 100%; max-width: 440px; margin: 2.5rem auto 0; }
+.show-poster { width: 100%; max-width: 600px; margin: 2.5rem auto 0; }
 .past-shows { max-width: 1210px; margin-top: 3.5rem; column-gap: clamp(2rem, 10vw, 9rem); }
 .past-shows img { width: 100%; aspect-ratio: 1.03; object-fit: cover; margin-bottom: 2rem; }
 .news-row { max-width: 1070px; align-items: center; margin-top: 2.5rem; }
