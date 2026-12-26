@@ -2,23 +2,32 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <!-- This page only forwards to the ticketing site. To change where it goes, change the address in all three places below. -->
+  <script>
+    // Forward before anything is drawn, keeping endings such as #classes.
+    location.replace('https://take5-tickets.take5improv.workers.dev/' + location.hash);
+  </script>
+  <noscript><meta http-equiv="refresh" content="0; url=https://take5-tickets.take5improv.workers.dev/"></noscript>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tickets | Take 5 Improv</title>
   <meta name="description" content="Tickets for Take 5 Improv shows and classes in Renton, Washington.">
   <link rel="icon" href="../favicon.ico" sizes="any">
-  <link rel="stylesheet" href="../css/style.css?v=2026-12-26b">
+  <!-- The styles are here, not in style.css, so there is nothing to wait for. Colors match the ticketing site. -->
+  <style>
+    :root { color-scheme: light dark; }
+    body { display: grid; place-content: center; justify-items: center; gap: 2rem; min-height: 100vh; margin: 0; background: #fff; color: #2d2d2a; font: 1rem/1.5 Georgia, serif; }
+    img { width: 220px; height: auto; }
+    a { color: inherit; visibility: hidden; animation: show 0s 4s forwards; }
+    @keyframes show { to { visibility: visible; } }
+    @media (prefers-color-scheme: dark) {
+      body { background: #232321; color: #eae6dd; }
+      img { filter: invert(1); mix-blend-mode: screen; }
+    }
+  </style>
 </head>
 <body>
-  <main class="white center">
-    <div class="wrap narrow">
-      <h1>Tickets</h1>
-      <!-- The ticketing site's address goes in this link, and nowhere else. -->
-      <p><a class="button" id="go" href="https://take5-tickets.take5improv.workers.dev/">See shows and classes</a></p>
-    </div>
-  </main>
-  <script>
-    // Forward straight away, keeping endings such as #classes.
-    location.replace(document.getElementById('go').href + location.hash);
-  </script>
+  <img src="../images/logo.png" width="1132" height="854" alt="Take 5 Improv">
+  <!-- Appears after 4 seconds, only if the forward did not work. -->
+  <a href="https://take5-tickets.take5improv.workers.dev/">See shows and classes</a>
 </body>
 </html>
