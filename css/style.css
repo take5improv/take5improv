@@ -80,6 +80,8 @@ blockquote { font-size: clamp(1.35rem, 1.85vw, 1.65rem); line-height: 1.2; margi
 .theater-grid .button { margin-top: 1.5rem; color: var(--teal); }
 
 /* ----- Director's Cut page ----- */
+.show-picture { margin: 0; justify-self: end; width: 100%; max-width: 560px; }
+.show-picture figcaption { margin-top: .5rem; font-size: .875rem; }
 .show-link { margin: 2rem 0 0; }
 .next-show { margin: 1.75rem 0; }
 .show-about { align-items: center; }
@@ -149,7 +151,7 @@ input, textarea, select { width: 100%; padding: .85rem 1rem; border: 1px solid v
   .two-columns, .hero-grid, .classes-grid, .events-list { grid-template-columns: minmax(0, 1fr); }
   .hero { padding: 2rem 0 4rem; }
   .hero-grid { gap: 2rem; }
-  .hero-grid img { order: -1; justify-self: center; max-width: 340px; }
+  .hero-grid img, .show-picture { order: -1; justify-self: center; max-width: 340px; }
   .hero-buttons { grid-template-columns: minmax(0, 270px); justify-content: center; gap: 1rem; margin-top: 2.5rem; }
   .news-row > img, .theater-grid > img { order: -1; }
   .classes-grid > img { min-height: 0; height: auto; }
